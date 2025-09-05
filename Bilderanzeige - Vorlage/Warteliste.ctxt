@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Warteliste
+comment1.params=
+comment1.target=Warteliste()
+comment2.params=bild
+comment2.target=void\ einfuegen(Bild)
+comment3.params=
+comment3.target=Bild\ entfernen()
+numComments=4
